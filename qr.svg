@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- PLACEHOLDER — generate the real QR (pointing at the store/smart
+       link) at launch and replace this file. -->
+  <rect width="100" height="100" fill="#fff"/>
+  <g fill="#0A2540">
+    <rect x="8" y="8" width="24" height="24"/><rect x="68" y="8" width="24" height="24"/>
+    <rect x="8" y="68" width="24" height="24"/>
+    <rect x="14" y="14" width="12" height="12" fill="#fff"/><rect x="74" y="14" width="12" height="12" fill="#fff"/>
+    <rect x="14" y="74" width="12" height="12" fill="#fff"/>
+    <rect x="44" y="10" width="8" height="8"/><rect x="44" y="26" width="8" height="8"/>
+    <rect x="10" y="44" width="8" height="8"/><rect x="26" y="44" width="8" height="8"/>
+    <rect x="44" y="44" width="12" height="12"/><rect x="66" y="44" width="8" height="8"/>
+    <rect x="82" y="44" width="8" height="8"/><rect x="44" y="66" width="8" height="8"/>
+    <rect x="60" y="66" width="8" height="8"/><rect x="76" y="76" width="8" height="8"/>
+    <rect x="60" y="84" width="8" height="8"/><rect x="84" y="60" width="8" height="8"/>
+  </g>
+</svg>

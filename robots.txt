@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+# Sitemap is generated at build (astro sitemap integration) and served
+# at /sitemap-index.xml — add the absolute Sitemap line at launch,
+# once the real domain is set in brand.config.mjs.
